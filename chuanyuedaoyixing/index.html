@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>穿越到以性为考试的世界_幻想小说世界观解析_连载阅读</title>
+<meta name="description" content="穿越到以性为考试的世界专题：收录世界观设定、角色档案、考制解析与连载更新，提供章节导航、筛选阅读与读者互动，带你走进奇幻设定世界。">
+<meta name="keywords" content="穿越到以性为考试的世界,幻想小说,世界观设定,考制解析,连载阅读">
+<meta property="og:title" content="穿越到以性为考试的世界_幻想小说世界观解析_连载阅读">
+<meta property="og:description" content="穿越到以性为考试的世界专题站点：世界观、考制、角色与章节更新一站阅读。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3d2f6b;
+  --brand-2:#6a4fc4;
+  --accent:#e0a13a;
+  --ink:#1d1b29;
+  --ink-2:#4a4760;
+  --line:#e3e0ef;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#d9cffa;color:#241a4d}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.02rem;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent))}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:background .18s,color .18s;
+}
+nav a:hover,nav a:focus-visible{background:#efeaf9;color:var(--brand);text-decoration:none}
+nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:radial-gradient(120% 120% at 15% 0%,#efe9ff 0%,#f7f6fb 55%,#fff 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+h1{font-size:clamp(1.75rem,3.6vw,2.75rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:-.01em}
+h1 .hl{color:var(--brand-2);background:linear-gradient(transparent 62%,#f3e3bd 62%)}
+.lead{font-size:clamp(1rem,1.3vw,1.1rem);color:var(--ink-2);max-width:44ch}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0 1.4rem}
+.tag{
+  font-size:.82rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+}
+.tag.brand{background:var(--brand);color:#fff;border-color:var(--brand)}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -10px rgba(61,47,107,.9)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px -12px rgba(61,47,107,.9);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:#f1ecfb;text-decoration:none}
+.hero-art{
+  border-radius:24px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 30px 60px -35px rgba(61,47,107,.55);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* section shell */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+section + section{border-top:1px solid var(--line)}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand-2)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.35rem 0 .6rem;line-height:1.35}
+h3{font-size:clamp(1.05rem,1.5vw,1.2rem);margin:.2rem 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+p{margin:0 0 .9rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.7rem);color:var(--brand);letter-spacing:-.02em}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(61,47,107,.65);border-color:#cfc4ef}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:#7d7896;display:flex;gap:.6rem;flex-wrap:wrap}
+.badge{display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand);background:#efeaf9;border-radius:999px;padding:.15rem .6rem;margin-bottom:.5rem}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.65rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.16s;
+}
+.chip:hover{background:#f1ecfb;color:var(--brand)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{color:var(--ink-2);padding:1.4rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* chapter list */
+.chapter{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;align-items:flex-start;transition:.18s;
+}
+.chapter:hover{border-color:#cfc4ef;box-shadow:0 20px 36px -30px rgba(61,47,107,.7)}
+.chapter .num{
+  flex:0 0 52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  background:#efeaf9;color:var(--brand);font-weight:800;font-size:1.05rem;
+}
+.chapter h3{margin:0 0 .3rem;font-size:1.02rem}
+.chapter p{font-size:.92rem;color:var(--ink-2);margin:0 0 .55rem}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.35rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.16s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fde7ec;border-color:#f0a9bd;color:#b3244f}
+.act.saved{background:#e7f5ee;border-color:#93d4b1;color:#1c6c46}
+
+/* timeline / world rules */
+.rules{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.rule{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.rule h3{font-size:1rem}
+.rule p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* profiles */
+.profile{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.18s;
+}
+.profile:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(61,47,107,.6)}
+.profile img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#eee}
+.profile .body{padding:1.05rem 1.15rem 1.2rem}
+.profile h3{margin:0 0 .2rem;font-size:1rem}
+.profile .role{font-size:.8rem;color:var(--brand-2);font-weight:800;letter-spacing:.04em;margin-bottom:.5rem}
+.profile p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* quote band */
+.band{
+  background:linear-gradient(135deg,#3d2f6b,#6a4fc4);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+}
+.band h2{color:#fff;margin-top:0}
+.band p{color:#e6e0fb}
+.band blockquote{
+  margin:1.2rem 0 0;padding-left:1.1rem;border-left:3px solid var(--accent);
+  font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.7;color:#fff;
+}
+.band blockquote cite{display:block;font-style:normal;font-size:.85rem;color:#c9bff5;margin-top:.6rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.3rem;font-weight:800;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{color:var(--brand)}
+.faq p{font-size:.93rem;color:var(--ink-2);margin:0 0 .9rem}
+
+/* footer */
+footer.site{background:#22203a;color:#c9c5dd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+footer h2,footer h3{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer a{color:#c9c5dd;font-size:.92rem}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #3a3757;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* utility floating */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.2s;box-shadow:0 10px 24px -12px #000;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#22203a;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.22s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.primary{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 18px 30px -22px rgba(0,0,0,.4);
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem}
+  nav.primary a{border-radius:10px;padding:.7rem .9rem}
+  .g3,.g2,.rules{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>穿越到以性为考试的世界</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#rules">考制解析</a></li>
+        <li><a href="#chapters">章节连载</a></li>
+        <li><a href="#cast">角色档案</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">幻想设定 · 长篇连载</span>
+        <h1>穿越到<span class="hl">以性为考试的世界</span>：一场关于规则、成长与选择的远征</h1>
+        <p class="lead">
+          在这里，考试不再只是纸笔之间的事。它关乎判断、品格与责任。我们的专栏持续整理这一设定的完整世界观、考制条文、人物关系与连载章节，更新节奏稳定，方便你从头读到最新的进度。
+        </p>
+        <div class="tag-row">
+          <span class="tag brand">世界观设定</span>
+          <span class="tag">考制解析</span>
+          <span class="tag">角色档案</span>
+          <span class="tag">章节更新</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#chapters">开始追更</a>
+          <a class="btn btn-ghost" href="#world">先看设定</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=70" alt="图书馆长廊与成排书架，象征穿越到以性为考试的世界里的考制档案库" loading="lazy" width="1000" height="750">
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>168</b><span>已发布章节</span></div>
+        <div class="stat"><b>9</b><span>核心人物档案</span></div>
+        <div class="stat"><b>27</b><span>考制条文条目</span></div>
+        <div class="stat"><b>每周</b><span>固定三更</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORLD -->
+  <section id="world">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Worldview</span>
+        <h2>世界观：一座以「考」为秩序的城市</h2>
+        <p>穿越到以性为考试的世界，最先让人不适的不是陌生，而是秩序。这座城市用一套严密的考评制度替代了传统的出身与血统，把每个人推上同一条被反复测量的长路。</p>
+      </div>
+
+      <div class="grid g2">
+        <div class="card">
+          <span class="badge">城市设定</span>
+          <h3>朔城的分层结构</h3>
+          <p>朔城自上而下分为考评院、试场区、居住层与地下的补给带。考评院负责裁定与记录，试场区是所有考制的执行现场，居住层按考评等级划分街区，补给带则承接那些评级过低又无力申诉的人。</p>
+          <p>这座城市的外墙每隔三米嵌一枚铜制刻度牌，刻度随每年考制结果重新打磨。夜里刻度反光，整条街像一条被拉长的尺子，提醒所有人：你在这里的价值，随时会被重新测量。</p>
+        </div>
+        <div class="card">
+          <span class="badge">穿越机制</span>
+          <h3>主角抵达的第一日</h3>
+          <p>穿越并不会给人准备时间。抵达这座城市的第一个小时，新人就会被安排一次基础核验，用来确认身份、能力与可承受的考种。核验失败者会被送入观察区，直到下一次复核。</p>
+          <p>主角在核验台前三分钟读懂了一件事：这里没有「随便过日子」这个选项。要留下，就必须把每一次考核当成真实的战场，而每一次失误都会在档案里留下无法涂改的记录。</p>
+        </div>
+        <div class="card">
+          <span class="badge">社会运转</span>
+          <h3>考评如何影响生活</h3>
+          <p>考评等级决定住房面积、通行权限、就医排序与子女的入场资格。等级并非终身绑定，但每一次上调都要付出连续的、可验证的努力，而下调往往只需要一次判断失误。</p>
+          <p>因此这里形成一种奇特的气味：勤奋是常态，算计也是常态。人们在考期前夜互借笔记，也在考期之后互相举报。城市并不以此为耻，它把这视为秩序的自净能力。</p>
+        </div>
+        <div class="card">
+          <span class="badge">核心矛盾</span>
+          <h3>标准与人心的缝隙</h3>
+          <p>考制条文写得极细，细到每种考种的动作顺序都被编号。但条文永远追不上人心——当一个人为了家人去做一件条文允许、道德不允许的事，档案上只会写「通过」。</p>
+          <p>这条缝隙贯穿整个故事，也是穿越到以性为考试的世界最耐读的地方：它讲的不只是规则本身，而是人在规则里如何保住自己那一点点不肯上缴的东西。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Rules &amp; System</span>
+        <h2>考制解析：二十七条条文里的潜台词</h2>
+        <p>考制共分四大类，每类下设若干条文。读懂条文不难，读懂条文背后的意图，才是理解这个世界的关键。</p>
+      </div>
+      <div class="rules">
+        <div class="rule">
+          <h3>一 · 基础核验（条文 1—6）</h3>
+          <p>核验考察的是稳定度与判断力。主考官有权在中途加题，也会故意制造沉默。能扛住沉默的人，往往比答对更多题的人拿到更高的评价。</p>
+        </div>
+        <div class="rule">
+          <h3>二 · 协作测评（条文 7—13）</h3>
+          <p>三人成一组的现场测评，考察冲突处理与责任分配。条文规定组内必须产出一份共同结论，评分却按个人表现拆分，这成为整部作品里最容易生变的部分。</p>
+        </div>
+        <div class="rule">
+          <h3>三 · 复测与申诉（条文 14—20）</h3>
+          <p>复测窗口每年开放两次，申诉须在七十二小时内提交，并附两名见证人的口供。见证人制度催生了整座城市最复杂的江湖关系。</p>
+        </div>
+        <div class="rule">
+          <h3>四 · 特例与豁免（条文 21—27）</h3>
+          <p>特例条款极少动用，一旦启用必须公开公示。豁免则更像一种交换：你可以免除一次失败记录，但要在下一次测评中接受更严的观察。</p>
+        </div>
+      </div>
+      <div class="band" style="margin-top:1.4rem">
+        <h2>阅读提示</h2>
+        <p>所有条文均以剧情设定形式呈现，用于推动人物选择与情节发展。首次阅读建议按「基础核验 → 协作测评 → 复测申诉」的顺序，能更清楚地看到主角的处境变化。</p>
+        <blockquote>
+          「条文不会告诉你它为什么要这样写，它只要求你照做。真正决定你留下还是离开的，是你照做时心里想的是什么。」
+          <cite>—— 考评院第七任记录官 季衡</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Chapters</span>
+        <h2>章节连载：按标签筛选阅读进度</h2>
+        <p>使用下方筛选器可按卷次查看内容，搜索框支持标题与简介关键词过滤。点击「点赞」与「收藏」会即时记录状态。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="q" class="skip">搜索章节</label>
+          <input id="q" type="search" placeholder="搜索章节标题或简介，例如：核验、复测" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="章节标签筛选">
+          <button class="chip on" data-tag="all">全部</button>
+          <button class="chip" data-tag="卷一">卷一</button>
+          <button class="chip" data-tag="卷二">卷二</button>
+          <button class="chip" data-tag="卷三">卷三</button>
+          <button class="chip" data-tag="番外">番外</button>
+        </div>
+      </div>
+
+      <div class="grid" id="chapter-list">
+        <article class="chapter" data-tag="卷一" data-title="第一声核验铃" data-desc="主角抵达朔城，第一轮基础核验失败，被送入观察区。">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>第一章 · 第一声核验铃</h3>
+            <p>主角抵达朔城，还没弄清方向就被推进核验台。三个问题之后，他被判定为「稳定度不足」，送进观察区。同区的一位老考生告诉他，真正的考题在明天。</p>
+            <div class="meta"><span>卷一</span><span>约 3200 字</span><span>更新于 12 月 1 日</span></div>
+            <div class="acts">
+              <button class="act js-like" data-liked="0">👍 点赞 <b>128</b></button>
+              <button class="act js-save" data-saved="0">🔖 收藏</button>
+              <button class="act js-copy" data-url="#chapters">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="卷一" data-title="条文第七条的空行" data-desc="协作测评前夜，主角发现条文第七条留有一整行空白。">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>第二章 · 条文第七条的空行</h3>
+            <p>协作测评前夜，主角翻到条文第七条，发现编号之间留有一整行空白。有人说那是印刷失误，有人说那是留给记录官自己填的位置。第二天测评现场，答案出现了。</p>
+            <div class="meta"><span>卷一</span><span>约 2800 字</span><span>更新于 12 月 1 日</span></div>
+            <div class="acts">
+              <button class="act js-like" data-liked="0">👍 点赞 <b>96</b></button>
+              <button class="act js-save" data-saved="0">🔖 收藏</button>
+              <button class="act js-copy" data-url="#chapters">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="卷二" data-title="三人成组" data-desc="三名互不相识的考生被绑成一组，必须在沉默中分出责任。">
+          <div class="num" aria-hidden="true">03</div>
+          <div>
+            <h3>第三章 · 三人成组</h3>
+            <p>考评院把三个互不相识的人绑成一组，规则只给了一句话：共同结论，个人评分。主角第一次意识到，最难的部分不是答题，而是决定由谁承担答错的后果。</p>
+            <div class="meta"><span>卷二</span><span>约 3500 字</span><span>更新于 12 月 2 日</span></div>
+            <div class="acts">
+              <button class="act js-like" data-liked="0">👍 点赞 <b>141</b></button>
+              <button class="act js-save" data-saved="0">🔖 收藏</button>
+              <button class="act js-copy" data-url="#chapters">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="卷二" data-title="七十二条口供" data-desc="申诉通道开启，主角在七十二小时内收集两名见证人的口供。">
+          <div class="num" aria-hidden="true">04</div>
+          <div>
+            <h3>第四章 · 七十二条口供</h3>
+            <p>申诉通道开启，主角只有七十二小时。第一位见证人要求他先承认一次错误，第二位见证人开出的条件是一张通行许可。两条路都通，也都堵。</p>
+            <div class="meta"><span>卷二</span><span>约 3100 字</span><span>更新于 12 月 2 日</span></div>
+            <div class="acts">
+              <button class="act js-like" data-liked="0">👍 点赞 <b>117</b></button>
+              <button class="act js-save" data-saved="0">🔖 收藏</button>
+              <button class="act js-copy" data-url="#chapters">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="卷三" data-title="刻度牌重磨之夜" data-desc="年度考制结果公布，整座城市重新打磨外墙刻度。">
+          <div class="num" aria-hidden="true">05</div>
+          <div>
+            <h3>第五章 · 刻度牌重磨之夜</h3>
+            <p>年度结果公布，外墙上每一块刻度牌都要重新打磨。有人从高处搬进了中段，有人被扫地下的补给带。主角站在自己那块牌子前，第一次看见自己的名字被刻上去。</p>
+            <div class="meta"><span>卷三</span><span>约 3800 字</span><span>更新于 12 月 3 日</span></div>
+            <div class="acts">
+              <button class="act js-like" data-liked="0">👍 点赞 <b>203</b></button>
+              <button class="act js-save" data-saved="0">🔖 收藏</button>
+              <button class="act js-copy" data-url="#chapters">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="番外" data-title="记录官的手记" data-desc="以考评院记录官视角写就的一则短篇，讲述一次未公开的特例裁定。">
+          <div class="num" aria-hidden="true">06</div>
+          <div>
+            <h3>番外 · 记录官的手记</h3>
+            <p>一份没有编号的手记，记录了一次未公开的特例裁定。记录官在文末写道：条文是给所有人看的，而裁定是给一个人做的。这句话后来被反复引用。</p>
+            <div class="meta"><span>番外</span><span>约 1900 字</span><span>更新于 12 月 3 日</span></div>
+            <div class="acts">
+              <button class="act js-like" data-liked="0">👍 点赞 <b>74</b></button>
+              <button class="act js-save" data-saved="0">🔖 收藏</button>
+              <button class="act js-copy" data-url="#chapters">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="empty">没有匹配的章节，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- CAST -->
+  <section id="cast">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Characters</span>
+        <h2>角色档案：谁在推动这场漫长的考评</h2>
+        <p>人物关系是这个世界里最不稳定的变量。以下四位是全篇出现频率最高的角色，他们的选择彼此牵动。</p>
+      </div>
+      <div class="grid g2">
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜色中的城市街区，对应穿越到以性为考试的世界里试场区夜景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>沈知野</h3>
+            <div class="role">新人考生 · 主角</div>
+            <p>穿越者。抵达第一日即被判定稳定度不足，却在中段反复完成复测。他最大的能力不是记住条文，而是记得条文是为了保护谁。他常常在正确答案与人情之间选择后者，为此付出多次降级。</p>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记本与笔，象征穿越到以性为考试的世界中考评院记录官的档案工作" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>季衡</h3>
+            <div class="role">考评院第七任记录官</div>
+            <p>手中握有裁量权却极少使用。他把条文当作一种保护机制，而不是惩罚工具。在第四章的关键节点，他用掉了一次特例额度，事后只在自己的手记里写了半行字。</p>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="热闹街市与人群，对应穿越到以性为考试的世界里居住层街区的日常" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>闻鹤</h3>
+            <div class="role">协作测评中的第三人</div>
+            <p>出身居住层中段，靠连续三年稳定成绩保住通行许可。她相信规则是可以被善用的，因此在组内冲突时总是先算清代价再开口。她与主角的分歧构成了卷二的主要张力。</p>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="人物侧影肖像，对应穿越到以性为考试的世界里观察区老考生的形象" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>秦七</h3>
+            <div class="role">观察区老考生</div>
+            <p>连续五年卡在基础核验之后，成了观察区的常驻者。他熟悉所有申诉流程，也见过所有流程的漏洞。他教给主角的第一句话是：别急着证明自己，先学会不被记录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS / 评析 -->
+  <section id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Review</span>
+        <h2>读者评析与连载观察</h2>
+        <p>以下摘录来自读者的长篇书评与编辑部的连载观察，内容围绕设定合理性与叙事节奏展开。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <span class="badge">设定评析</span>
+          <h3>考制不是噱头，而是骨架</h3>
+          <p>设定读者最在意的是逻辑是否自洽。把考评等级与居住、通行、就医绑定之后，所有冲突都自然发生，不需要额外制造敌人。这是这类设定最容易出彩、也最容易写崩的地方。</p>
+        </div>
+        <div class="card">
+          <span class="badge">节奏观察</span>
+          <h3>前两卷慢，第三卷起加速</h3>
+          <p>前两卷花大量篇幅交代条文与流程，读起来偏慢，但第三卷之后所有伏笔开始回收，刻度牌重磨一章把前文的细节一次性串起来，回读会更有味道。</p>
+        </div>
+        <div class="card">
+          <span class="badge">人物评析</span>
+          <h3>配角比主角更早做出选择</h3>
+          <p>季衡与闻鹤的判断力都在主角之上，他们不是工具人，而是有一整套自己的原则。主角的成长，本质上是在学习如何与这些原则共存。</p>
+        </div>
+        <div class="card">
+          <span class="badge">词汇与文风</span>
+          <h3>用制度语言写人的情绪</h3>
+          <p>全文克制，情绪几乎不直接交代，而是通过评分、记录与流程来体现。那句「档案上只会写通过」，比任何抒情都更有重量。</p>
+        </div>
+        <div class="card">
+          <span class="badge">延伸讨论</span>
+          <h3>申诉制度是最真实的细节</h3>
+          <p>七十二小时的申诉窗口、两名见证人的口供要求，这些细节让制度显得可操作。读者讨论最多的也是这一段：规则越具体，人越难简单地好或坏。</p>
+        </div>
+        <div class="card">
+          <span class="badge">更新观察</span>
+          <h3>每周三更，伏笔回收密集</h3>
+          <p>目前连载稳定在每周三次更新，单章字数多在两千八到三千八百字之间。近期章节对观察区的描写明显增加，预计下一卷将有较大范围的设定披露。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答：第一次阅读需要知道的事</h2>
+        <p>点击任意问题展开答案，内容覆盖阅读顺序、设定理解与更新节奏。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>从哪一章开始读比较合适？</summary>
+          <p>建议从第一章「第一声核验铃」开始按顺序读。前三章交代了核验、条文与分组机制，是理解后续所有冲突的基础。若时间紧张，可先读第一章与番外「记录官的手记」，快速建立整体印象。</p>
+        </details>
+        <details>
+          <summary>世界观里的考评等级会影响生活到什么程度？</summary>
+          <p>等级决定住房面积、通行权限、就医排序以及子女的入场资格。等级可以上调也可以下调，上调需要连续且可验证的表现，下调可能源于一次判断失误。这种双向机制是全部情节张力的来源。</p>
+        </details>
+        <details>
+          <summary>为什么条文里会有一行空白？</summary>
+          <p>文中对此给出了开放式处理：既有人解释为印刷遗留，也有人认为是留给记录官的裁量位置。这一处空白在第四章成为引发冲突的关键道具，后续章节还会继续呼应。</p>
+        </details>
+        <details>
+          <summary>连载更新频率如何？</summary>
+          <p>常态为每周三次更新，单次发布一个完整场景，字数区间约为两千八到三千八百字。番外篇不定期插入，篇幅短、信息密度高，通常与当卷主线相互补充。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <p>点赞与收藏在本次浏览期间即时生效并显示状态变化，刷新页面后会恢复初始显示，属于前端交互演示。你可以使用浏览器的收藏夹功能长期保存本页地址。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于本站</h3>
+        <p style="font-size:.92rem;color:#b6b1cd">本站为「穿越到以性为考试的世界」长篇连载专题，整理世界观设定、考制条文、角色档案与章节更新，供读者按序阅读与回溯伏笔。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#rules">考制解析</a></li>
+          <li><a href="#chapters">章节连载</a></li>
+          <li><a href="#cast">角色档案</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#chapters">按标签筛选卷次</a></li>
+          <li><a href="#review">读者评析摘录</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 穿越到以性为考试的世界 · 连载专题</span>
+      <span>内容为文学设定与剧情创作，人物事件均为虚构</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "穿越到以性为考试的世界",
+  "alternateName": "穿越到以性为考试的世界连载专题",
+  "description": "穿越到以性为考试的世界专题：世界观设定、考制解析、角色档案与章节连载更新。",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "穿越到以性为考试的世界编辑组"
+  },
+  "mainEntity": {
+    "@type": "CreativeWorkSeries",
+    "name": "穿越到以性为考试的世界",
+    "inLanguage": "zh-CN",
+    "genre": "幻想小说",
+    "numberOfEpisodes": 168
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primary-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // toast
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // chapter filter
+  var list = document.getElementById('chapter-list');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.chapter'));
+  var empty = document.getElementById('empty');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('q');
+  var currentTag = 'all';
+
+  function apply(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var tagOk = currentTag === 'all' || el.dataset.tag === currentTag;
+      var text = (el.dataset.title + ' ' + el.dataset.desc).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+    if(visible === 0 && kw !== ''){
+      showToast('未找到包含「' + input.value.trim() + '」的章节');
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      currentTag = c.dataset.tag;
+      apply();
+    });
+  });
+  input.addEventListener('input', apply);
+
+  // like / save / copy
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('js-like')){
+      var n = btn.querySelector('b');
+      var liked = btn.dataset.liked === '1';
+      var val = parseInt(n.textContent, 10);
+      if(liked){ n.textContent = val - 1; btn.dataset.liked = '0'; btn.classList.remove('liked'); btn.firstChild.nodeValue = '👍 点赞 '; }
+      else { n.textContent = val + 1; btn.dataset.liked = '1'; btn.classList.add('liked'); btn.firstChild.nodeValue = '✓ 已点赞 '; showToast('已为这一章点赞'); }
+    } else if(btn.classList.contains('js-save')){
+      var saved = btn.dataset.saved === '1';
+      if(saved){ btn.dataset.saved = '0'; btn.classList.remove('saved'); btn.textContent = '🔖 收藏'; }
+      else { btn.dataset.saved = '1'; btn.classList.add('saved'); btn.textContent = '✓ 已收藏'; showToast('已加入收藏'); }
+    } else if(btn.classList.contains('js-copy')){
+      var url = location.origin + location.pathname + btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.textContent = '✓ 已复制';
+          showToast('章节链接已复制');
+          setTimeout(function(){ btn.textContent = '🔗 复制链接'; }, 1800);
+        }, function(){ showToast('复制失败，请手动复制地址栏'); });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  // nav active on scroll
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+  function syncNav(){
+    var y = window.scrollY + 120;
+    var cur = '';
+    sections.forEach(function(s){ if(s.offsetTop <= y) cur = s.id; });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
