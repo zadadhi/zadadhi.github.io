@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玉蚌细缝_玉蚌细缝工艺解析_玉蚌细缝文化传承</title>
+<meta name="description" content="玉蚌细缝专注传统玉石镶嵌与细缝工艺，呈现原创饰品、工艺解析与文化故事，提供定制咨询与线下体验。">
+<meta name="keywords" content="玉蚌细缝,玉蚌细缝工艺,玉石镶嵌,细缝技法,传统玉雕">
+<link rel="canonical" href="https://www.codestudy520.icu/">
+<style>
+:root{
+  --ink:#1d2a2f;
+  --ink-2:#3a4a50;
+  --muted:#66787f;
+  --paper:#f4f7f6;
+  --paper-2:#ffffff;
+  --jade:#0f7a6a;
+  --jade-d:#0a5a4f;
+  --jade-l:#d9efe9;
+  --gold:#c99a4b;
+  --line:#dfe8e6;
+  --shadow:0 10px 30px rgba(15,60,54,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","SimSun",Georgia,serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--jade-d);text-decoration:none}
+a:hover{color:var(--gold)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,3.1rem);letter-spacing:.04em}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(48px,7vw,92px) 0}
+.section:nth-of-type(even){background:var(--paper-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--jade);border:1px solid var(--jade-l);background:#eef7f4;
+  padding:.28em .9em;border-radius:999px;margin-bottom:1em;font-family:system-ui,sans-serif;
+}
+.lead{color:var(--ink-2);max-width:62ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(244,247,246,.88);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.18rem;letter-spacing:.12em;color:var(--jade-d)}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#9fe0d2,#0f7a6a 62%,#0a4b43);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);flex:none
+}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0;font-family:system-ui,sans-serif;font-size:.94rem}
+.nav-links a{padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);transition:background .25s,color .25s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--jade-l);color:var(--jade-d);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(15,122,106,.28)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.45rem .7rem;cursor:pointer;font-family:system-ui,sans-serif;color:var(--ink-2)
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(15,122,106,.3)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef7f4 0%,#e3f1ee 42%,#f4f7f6 100%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(40px,6vw,80px) 0}
+.hero h1 small{display:block;font-size:.42em;color:var(--jade);letter-spacing:.3em;font-weight:500;margin-bottom:.6em;font-family:system-ui,sans-serif}
+.hero .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.55rem;border-radius:999px;
+  font-family:system-ui,sans-serif;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .22s ease,box-shadow .22s ease,background .22s ease;
+}
+.btn-primary{background:var(--jade);color:#fff;box-shadow:0 8px 22px rgba(15,122,106,.28)}
+.btn-primary:hover{background:var(--jade-d);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--jade-d);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--jade);transform:translateY(-2px);color:var(--jade-d)}
+.btn:focus-visible{outline:3px solid rgba(15,122,106,.35);outline-offset:2px}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:#dceeea}
+.hero-figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);border-radius:14px;
+  padding:.55rem .9rem;font-size:.82rem;color:var(--ink-2);font-family:system-ui,sans-serif;box-shadow:var(--shadow)
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.5rem 0;margin-top:-1px}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--jade-d);letter-spacing:.02em}
+.stat span{font-size:.82rem;color:var(--muted);font-family:system-ui,sans-serif;letter-spacing:.06em}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,3vw,38px)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;height:100%
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9e4dd}
+.card h3{color:var(--jade-d)}
+.card p{font-size:.95rem;color:var(--ink-2);margin-bottom:0}
+.card .num{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.18em;color:var(--gold);display:block;margin-bottom:.5rem}
+
+/* craft */
+.craft-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:1.5rem}
+.craft-list li{background:#f7fbfa;border-left:3px solid var(--jade);border-radius:0 12px 12px 0;padding:1rem 1.2rem}
+.craft-list strong{display:block;color:var(--jade-d);margin-bottom:.3rem}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  font-family:system-ui,sans-serif;font-size:.86rem;padding:.42rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;transition:.22s
+}
+.chip:hover{border-color:var(--jade);color:var(--jade-d)}
+.chip[aria-pressed="true"]{background:var(--jade);color:#fff;border-color:var(--jade)}
+.chip:focus-visible{outline:3px solid rgba(15,122,106,.3);outline-offset:2px}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;margin-left:auto;border:1px solid var(--line);
+  border-radius:999px;background:#fff;padding:.3rem .5rem .3rem 1rem
+}
+.search-box input{border:0;outline:0;font:inherit;font-family:system-ui,sans-serif;font-size:.9rem;background:transparent;width:clamp(120px,22vw,220px);color:var(--ink)}
+.search-box button{border:0;background:var(--jade);color:#fff;border-radius:999px;padding:.32rem .9rem;cursor:pointer;font-family:system-ui,sans-serif;font-size:.85rem}
+.search-box button:hover{background:var(--jade-d)}
+
+/* work cards */
+.work{overflow:hidden;display:flex;flex-direction:column}
+.work .thumb{aspect-ratio:16/11;overflow:hidden;background:#e6f2ef}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.work:hover .thumb img{transform:scale(1.07)}
+.work .body{padding:1.2rem 1.35rem 1.35rem}
+.work .body h3{margin-bottom:.35rem}
+.work .meta{font-size:.82rem;color:var(--muted);font-family:system-ui,sans-serif;letter-spacing:.06em;margin-bottom:.6rem}
+.work .tag{display:inline-block;font-size:.75rem;font-family:system-ui,sans-serif;background:var(--jade-l);color:var(--jade-d);padding:.1em .7em;border-radius:999px}
+.work .tools{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;font-family:system-ui,sans-serif;font-size:.85rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .8rem;cursor:pointer;color:var(--ink-2);transition:.2s
+}
+.icon-btn:hover{border-color:var(--jade);color:var(--jade-d)}
+.icon-btn.liked{background:#fdeeee;border-color:#e6a8a8;color:#b6423f}
+.icon-btn.saved{background:#fff7e6;border-color:var(--gold);color:#96701f}
+.icon-btn:focus-visible{outline:3px solid rgba(15,122,106,.3);outline-offset:2px}
+.empty-msg{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 0;font-family:system-ui,sans-serif}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font:inherit;
+  font-size:1rem;color:var(--jade-d);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:focus-visible{outline:3px solid rgba(15,122,106,.3);outline-offset:-3px}
+.faq-q .plus{font-family:system-ui,sans-serif;color:var(--gold);transition:transform .25s ease;flex:none}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{max-height:340px;padding:0 1.2rem 1.1rem}
+
+/* quote / visit */
+.visit{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,3vw,45px);align-items:center}
+.visit figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.info-list{list-style:none;padding:0;margin:1.2rem 0 0}
+.info-list li{display:flex;gap:.8rem;padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.info-list b{min-width:5.5em;color:var(--jade-d);font-weight:600}
+
+/* footer */
+.site-footer{background:#12211f;color:#cfe0dc;padding:clamp(40px,5vw,64px) 0 24px;font-size:.92rem}
+.site-footer h3{color:#fff;font-size:1.05rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer a{color:#a9ccc4}
+.site-footer a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa8a2;font-family:system-ui,sans-serif;font-size:.82rem}
+.social-links{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+
+/* toast & toTop */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-family:system-ui,sans-serif;
+  font-size:.88rem;transition:.3s ease;z-index:99;box-shadow:var(--shadow)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--jade-d);cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--jade);color:#fff}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{aspect-ratio:16/10;max-height:420px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .visit{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:rgba(244,247,246,.98);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    display:none;gap:.2rem;box-shadow:var(--shadow)
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.72rem .9rem}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.6rem}
+  .grid-3,.grid-2,.craft-list{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .section{padding:42px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="玉蚌细缝首页">
+      <span class="mark" aria-hidden="true"></span>玉蚌细缝
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#craft">工艺脉络</a></li>
+        <li><a href="#works">细缝作品</a></li>
+        <li><a href="#culture">文化故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#visit">到访体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle"><small>玉蚌细缝 · 传统镶嵌工艺品牌</small>把一道细缝，磨成玉与蚌之间的呼吸</h1>
+        <p class="lead">玉蚌细缝以“薄如线、稳如榫”的镶嵌方式，把玉料与蚌壳肌理扣合在毫厘之间。我们坚持手工开缝、手工合缝，从选料到成品平均经历十九道工序，让每一件作品都保留材料本来的光泽与温度。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#works">浏览细缝作品</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=70" alt="玉蚌细缝工艺镶嵌玉石饰片的手工特写，呈现细缝合拢瞬间" width="900" height="1125" loading="eager">
+        <figcaption class="hero-badge">2026 冬季 · 细缝合拢</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="品牌工艺数据">
+      <div class="stat"><b>19</b><span>道手工工序</span></div>
+      <div class="stat"><b>0.15mm</b><span>细缝预留公差</span></div>
+      <div class="stat"><b>12年</b><span>镶嵌技法积累</span></div>
+      <div class="stat"><b>3600+</b><span>件成品交付</span></div>
+    </div>
+  </div>
+
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <span class="eyebrow">Craft Lineage</span>
+      <h2 id="craftTitle">玉蚌细缝的工艺脉络</h2>
+      <p class="lead">所谓“细缝”，并不是简单地把两块材料拼在一起。玉蚌细缝强调三道关卡：缝隙的走向要顺着玉料水线，蚌壳的弧度要贴合镶嵌槽口，合缝时的胶料与压力必须在同一时刻达到平衡。任何一处偏差，都会在光线下显出痕迹。</p>
+      <ul class="craft-list">
+        <li><strong>选料定缝</strong>先看玉料的水线与杂质分布，再决定细缝走向，让缝隙顺着天然纹理“藏”起来。</li>
+        <li><strong>开槽留白</strong>用慢速雕刻笔开出弧形槽口，槽壁保留细微粗糙度，为后续咬合提供抓力。</li>
+        <li><strong>蚌壳磨弧</strong>将蚌壳内层打磨成与玉面完全贴合的双曲面，弧度误差控制在极小范围。</li>
+        <li><strong>合缝定形</strong>在恒温环境中完成合缝，轻压、静置、复检，确认细缝在侧光下连续不断。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <span class="eyebrow">Selected Works</span>
+      <h2 id="worksTitle">玉蚌细缝精选作品</h2>
+      <p class="lead">以下作品均以玉蚌细缝技法完成，涵盖吊坠、胸针、耳饰与摆件四类。可按类别筛选，也可在搜索框内输入关键词快速查找。</p>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="pendant" aria-pressed="false">吊坠</button>
+        <button class="chip" data-filter="brooch" aria-pressed="false">胸针</button>
+        <button class="chip" data-filter="earring" aria-pressed="false">耳饰</button>
+        <button class="chip" data-filter="ornament" aria-pressed="false">摆件</button>
+        <label class="search-box">
+          <span class="visually-hidden" style="position:absolute;left:-9999px">搜索作品</span>
+          <input type="search" id="searchInput" placeholder="搜索作品关键词…" aria-label="搜索作品">
+          <button type="button" id="searchBtn">查找</button>
+        </label>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card work" data-cat="pendant" data-keys="白玉 细缝 吊坠 水线">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=70" alt="白玉薄片与蚌壳肌理以玉蚌细缝方式镶嵌而成的吊坠" width="800" height="550" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">吊坠</span>
+            <h3>水线白璧坠</h3>
+            <p class="meta">白玉 · 蚌壳内层 · 0.12mm 细缝</p>
+            <p>沿白玉水线开出弧形细缝，蚌壳以双曲面嵌入，逆光时可见一道柔和过渡带。</p>
+            <div class="tools">
+              <button class="icon-btn like" data-count="128" aria-label="为水线白璧坠点赞">赞 <span>128</span></button>
+              <button class="icon-btn save" aria-label="收藏水线白璧坠">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="brooch" data-keys="青玉 胸针 细缝 松石">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=70" alt="青玉胸针上的玉蚌细缝与松石点缀细节" width="800" height="550" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">胸针</span>
+            <h3>青玉松石胸针</h3>
+            <p class="meta">青玉 · 松石嵌片 · 三缝并列</p>
+            <p>三道平行细缝依次收窄，松石嵌片由宽到窄，形成由近及远的视觉节奏。</p>
+            <div class="tools">
+              <button class="icon-btn like" data-count="96" aria-label="为青玉松石胸针点赞">赞 <span>96</span></button>
+              <button class="icon-btn save" aria-label="收藏青玉松石胸针">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="earring" data-keys="耳饰 蚌壳 细缝 弧度">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=70" alt="耳饰垂坠处的玉蚌细缝镶嵌结构" width="800" height="550" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">耳饰</span>
+            <h3>弧光盈耳</h3>
+            <p class="meta">蚌壳双层 · 银饰托底 · 内弧细缝</p>
+            <p>蚌壳磨出内弧后与银托咬合，行走时细缝处随光线开合，呈现流动的珠光。</p>
+            <div class="tools">
+              <button class="icon-btn like" data-count="73" aria-label="为弧光盈耳点赞">赞 <span>73</span></button>
+              <button class="icon-btn save" aria-label="收藏弧光盈耳">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="ornament" data-keys="摆件 玉蚌细缝 台座 光影">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="案头玉石摆件以玉蚌细缝连接底座的场景" width="800" height="550" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">摆件</span>
+            <h3>静台细缝摆件</h3>
+            <p class="meta">青白玉 · 黑檀底座 · 水平细缝</p>
+            <p>水平细缝贯穿玉体与底座交界处，使摆件在室内光影中呈现悬浮感。</p>
+            <div class="tools">
+              <button class="icon-btn like" data-count="154" aria-label="为静台细缝摆件点赞">赞 <span>154</span></button>
+              <button class="icon-btn save" aria-label="收藏静台细缝摆件">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="pendant" data-keys="墨玉 吊坠 裂纹 补缝">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=70" alt="墨玉吊坠沿天然纹理开出玉蚌细缝的局部" width="800" height="550" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">吊坠</span>
+            <h3>墨纹顺势坠</h3>
+            <p class="meta">墨玉 · 天然纹理 · 曲线细缝</p>
+            <p>顺应料内天然纹路开出曲线细缝，把原本的瑕疵转化为作品最动人的走向。</p>
+            <div class="tools">
+              <button class="icon-btn like" data-count="88" aria-label="为墨纹顺势坠点赞">赞 <span>88</span></button>
+              <button class="icon-btn save" aria-label="收藏墨纹顺势坠">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="brooch" data-keys="胸针 细缝 对称 蚌壳">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=800&q=70" alt="对称式胸针上玉蚌细缝衔接两侧蚌壳的工艺细节" width="800" height="550" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">胸针</span>
+            <h3>双蚌合页胸针</h3>
+            <p class="meta">蚌壳双侧 · 中轴对称 · 铰接细缝</p>
+            <p>两侧蚌壳在中央形成铰接式细缝，开合之间可见内部的珍珠光泽层次。</p>
+            <div class="tools">
+              <button class="icon-btn like" data-count="112" aria-label="为双蚌合页胸针点赞">赞 <span>112</span></button>
+              <button class="icon-btn save" aria-label="收藏双蚌合页胸针">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-msg" id="emptyMsg" hidden>没有找到匹配的作品，请尝试其他关键词或类别。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="culture" aria-labelledby="cultureTitle">
+    <div class="wrap">
+      <span class="eyebrow">Stories & Notes</span>
+      <h2 id="cultureTitle">细缝背后的文化故事</h2>
+      <div class="grid-2">
+        <div class="reveal">
+          <h3>从蚌壳的层次说起</h3>
+          <p>蚌壳经过多年叠层形成珠光层，纹理细密而方向各异。玉蚌细缝选择蚌壳内层作为镶嵌材料，正是因为它在侧光下能形成连续、柔和的反射。工艺师常说，细缝不是接缝，而是蚌壳呼吸的位置。</p>
+          <p>在近年的工艺交流中，越来越多年轻设计师开始关注这种低反差的镶嵌方式。相较于大面积镂空或高对比镶石，玉蚌细缝更强调边缘的克制与整体的完整感，适合日常佩戴，也更考验耐心。</p>
+        </div>
+        <div class="reveal">
+          <h3>2026 冬季工艺观察</h3>
+          <p>今年冬季，玉蚌细缝工作坊集中完成了三批弧面蚌壳的贴合测试，结果显示：当细缝预留宽度稳定在 0.12 至 0.18 毫米区间时，合缝后的视觉连续性最佳，同时不影响玉料的透光表现。</p>
+          <p>同期开放的“细缝一日体验”已有超过两百位参与者完成打磨与合缝练习。多数人反馈，只有在亲手完成一道细缝之后，才真正理解为什么这种技法必须放慢速度。</p>
+          <p>此外，品牌与多所高校设计学院合作，将玉蚌细缝的工艺要点整理成教学示例，用于课堂讲解材料贴合与应力分布的基础原理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于玉蚌细缝的常见问答</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">玉蚌细缝的“细缝”到底指什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>指的是玉料与蚌壳或其他嵌片之间预留并合拢的那条缝隙。它既是结构连接处，也是决定作品光线走向与整体观感的关键位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">细缝宽度越窄越好吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>并非如此。过窄会压缩材料的伸缩空间，合缝后容易产生应力痕；过宽则破坏视觉连续性。玉蚌细缝通常把预留宽度控制在零点一至零点二毫米之间，并根据材料特性微调。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一件玉蚌细缝作品大概需要多久完成？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常规吊坠约需五到七天，复杂弧面摆件可达两周以上。时间主要消耗在开槽、磨弧与多次复检，而不是打磨抛光。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日常佩戴需要注意什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>避免剧烈碰撞与长时间浸泡热水，清洁时用软布轻拭即可。蚌壳层对强酸碱较敏感，建议远离香水与清洁剂。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit" aria-labelledby="visitTitle">
+    <div class="wrap visit">
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="玉蚌细缝线下体验空间内的玉石镶嵌工具与工作台" width="900" height="600" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Visit Us</span>
+        <h2 id="visitTitle">到访玉蚌细缝体验空间</h2>
+        <p class="lead">体验空间提供工艺展示、材料触摸与预约制细缝练习。每次接待人数有限，建议提前电话或留言预约，以便工艺师准备材料。</p>
+        <ul class="info-list">
+          <li><b>开放时间</b><span>周二至周日 10:00–18:30</span></li>
+          <li><b>体验课程</b><span>细缝入门（约 90 分钟）／弧面磨合（约 3 小时）</span></li>
+          <li><b>预约方式</b><span>电话 010-0000-0000 或在本页留言，24 小时内回复</span></li>
+          <li><b>工艺展示</b><span>每月第一周六下午举办玉蚌细缝工艺开放日</span></li>
+        </ul>
+        <div class="actions" style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>玉蚌细缝</h3>
+        <p>专注玉石与蚌壳的细缝镶嵌工艺，从事饰品设计、摆件制作与工艺体验。以克制的线条，呈现材料的自然层次与光泽。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul style="list-style:none;padding:0">
+          <li><a href="#craft">工艺脉络</a></li>
+          <li><a href="#works">细缝作品</a></li>
+          <li><a href="#culture">文化故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>工艺关键词</h3>
+        <ul style="list-style:none;padding:0">
+          <li>玉蚌细缝镶嵌</li>
+          <li>玉石细缝技法</li>
+          <li>蚌壳弧面贴合</li>
+          <li>手工开槽工艺</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <p>邮箱：hello@yubang.example<br>电话：010-0000-0000</p>
+        <ul class="social-links">
+          <li><a href="#top">微信</a></li>
+          <li><a href="#top">微博</a></li>
+          <li><a href="#top">小红书</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 玉蚌细缝 · 保留所有权利</span>
+      <span>手工开缝 · 手工合缝 · 工艺可见</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tid;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tid);tid=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#workGrid .work');
+  var empty=document.getElementById('emptyMsg');
+  var input=document.getElementById('searchInput');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=(activeFilter==='all')||(c.dataset.cat===activeFilter);
+      var text=(c.dataset.keys+' '+c.textContent).toLowerCase();
+      var keyOk=!q||text.indexOf(q)>-1;
+      var ok=catOk&&keyOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.hidden=shown>0;
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      ch.setAttribute('aria-pressed','true');
+      activeFilter=ch.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast(input.value?'已按“'+input.value+'”筛选':'已显示全部作品');
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10);
+      var liked=btn.classList.toggle('liked');
+      n=liked?n+1:n-1;
+      btn.dataset.count=n;
+      btn.querySelector('span').textContent=n;
+      showToast(liked?'感谢点赞，已计入'+n:'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'作品已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var a=q.nextElementSibling;
+      var open=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',open?'false':'true');
+      a.classList.toggle('open',!open);
+    });
+  });
+
+  /* 分享 & 复制 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,text:'玉蚌细缝 · 传统镶嵌工艺品牌',url:location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){showToast('分享成功')}).catch(function(){showToast('已唤起分享面板')});
+    }else{
+      if(navigator.clipboard){navigator.clipboard.writeText(location.href).catch(function(){})}
+      showToast('已复制链接，可粘贴分享给好友');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){showToast('页面链接已复制')}).catch(function(){showToast('复制失败，请手动复制地址栏')});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+    },{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"玉蚌细缝",
+  "description":"玉蚌细缝专注传统玉石与蚌壳细缝镶嵌工艺，提供原创饰品、工艺解析与线下体验。",
+  "url":"https://www.codestudy520.icu/",
+  "sameAs":["https://www.codestudy520.icu/"],
+  "areaServed":"中国",
+  "foundingDate":"2014",
+  "slogan":"把一道细缝，磨成玉与蚌之间的呼吸"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"玉蚌细缝",
+  "url":"https://www.codestudy520.icu/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.codestudy520.icu/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
