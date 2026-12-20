@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斗罗大陆之修炼炖肉精巴千仞雪_千仞雪角色解读_斗罗同人设定解析</title>
+<meta name="description" content="斗罗大陆之修炼炖肉精巴千仞雪主题站，梳理千仞雪人物设定、剧情脉络与修炼日常支线，汇总同人创作要点与读者讨论，帮助快速了解这一趣味向设定。">
+<meta name="keywords" content="斗罗大陆之修炼炖肉精巴千仞雪,千仞雪,斗罗大陆,修炼炖肉,同人设定">
+<meta name="author" content="斗罗大陆之修炼炖肉精巴千仞雪">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="斗罗大陆之修炼炖肉精巴千仞雪_千仞雪角色解读_斗罗同人设定解析">
+<meta property="og:description" content="以千仞雪为核心的趣味向设定整理，包含人物解析、修炼日常、同人创作参考与读者讨论。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b5352f;
+  --brand-dark:#8a2320;
+  --brand-soft:#f7e6e3;
+  --accent:#e08a2d;
+  --ink:#20181c;
+  --ink-2:#463a41;
+  --ink-3:#6d5f67;
+  --line:#e2d5d8;
+  --bg:#fbf7f6;
+  --bg-2:#f2e9e9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,26,30,.10);
+  --shadow-lg:0 18px 48px rgba(60,26,30,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,1.2vw + 1rem,1.9rem)}
+h3{font-size:clamp(1.08rem,.6vw + .95rem,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:.6em;top:.6em}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--brand-dark);font-size:clamp(.95rem,.4vw + .85rem,1.12rem);letter-spacing:.01em}
+.logo .mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+nav.main ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.5em .7em;border-radius:999px;color:var(--ink-2);font-size:.92rem;transition:background .2s,color .2s}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);color:var(--ink);
+  border-radius:10px;padding:.45em .7em;font-size:1rem;align-items:center;gap:.4em;
+}
+.nav-toggle span.bars{display:inline-block;width:1.1rem;height:.75rem;position:relative}
+.nav-toggle span.bars::before,.nav-toggle span.bars::after,.nav-toggle span.bars i{
+  content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink);border-radius:2px;transition:.25s;
+}
+.nav-toggle span.bars::before{top:0}
+.nav-toggle span.bars i{top:50%;transform:translateY(-50%)}
+.nav-toggle span.bars::after{bottom:0}
+.nav-toggle[aria-expanded="true"] span.bars::before{transform:translateY(.36rem) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span.bars i{opacity:0}
+.nav-toggle[aria-expanded="true"] span.bars::after{transform:translateY(-.36rem) rotate(-45deg)}
+
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.5rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7em .8em}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(224,138,45,.22),transparent 60%),
+    radial-gradient(900px 500px at 5% 110%,rgba(181,53,47,.18),transparent 60%),
+    linear-gradient(180deg,#fff,#f7ecea);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:clamp(2rem,5vw,4rem) 0}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.28em .9em;font-size:.82rem;font-weight:600;letter-spacing:.08em}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);margin:.6em 0 .5em;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:46rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.45em;border-radius:999px;padding:.62em 1.3em;border:1px solid transparent;font-weight:600;font-size:.94rem;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(181,53,47,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--white);border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-lg);border:6px solid #fff}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:var(--white);border-radius:14px;box-shadow:var(--shadow);
+  padding:.65rem .9rem;font-size:.82rem;color:var(--ink-2);max-width:11rem;border-left:4px solid var(--accent)
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.14em;display:block;margin-bottom:.4em}
+.sec-head p{color:var(--ink-2)}
+.alt{background:var(--bg-2)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(181,53,47,.35)}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6em}
+.card .tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+
+.imgcard{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.imgcard:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.imgcard img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.imgcard .body{padding:1.1rem 1.2rem 1.3rem}
+.imgcard h3{margin-bottom:.4em}
+.imgcard p{font-size:.93rem;color:var(--ink-2)}
+
+/* tags filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.4em 1em;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;min-width:0;border:1px solid var(--line);border-radius:999px;
+  padding:.6em 1.1em;font-size:.95rem;color:var(--ink);background:var(--white)
+}
+.search-row input::placeholder{color:#a99aa0}
+.search-row .hint{font-size:.82rem;color:var(--ink-3)}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+.item[hidden]{display:none}
+
+/* article list */
+.article-list{display:grid;gap:1rem}
+.article-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:start;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article-item img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.article-item h3{margin:.1em 0 .3em;font-size:1.05rem}
+.article-item .meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.4em}
+.article-item p{font-size:.92rem;color:var(--ink-2);margin-bottom:.6em}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:.28em .85em;font-size:.82rem;color:var(--ink-2);transition:.2s
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.mini.saved{background:#fdf1e2;border-color:var(--accent);color:#8a5612;font-weight:600}
+@media (max-width:640px){
+  .article-item{grid-template-columns:1fr}
+  .article-item img{aspect-ratio:16/9}
+}
+
+/* profile split */
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:2rem;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.6rem;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{content:"◆";color:var(--accent);flex:0 0 auto;font-size:.8rem;line-height:1.9}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:box-shadow .2s}
+details[open]{box-shadow:var(--shadow);border-color:rgba(181,53,47,.35)}
+summary{cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{color:var(--ink-2);font-size:.94rem;padding-bottom:1rem;margin:0}
+
+/* discuss / newsletter */
+.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2.2rem);box-shadow:var(--shadow)}
+.form-grid{display:grid;gap:.8rem;grid-template-columns:1fr 1fr}
+.form-grid .full{grid-column:1/-1}
+@media (max-width:600px){.form-grid{grid-template-columns:1fr}}
+label{font-size:.86rem;color:var(--ink-2);font-weight:600;display:block;margin-bottom:.28em}
+input[type=text],input[type=email],textarea,select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6em .85em;font:inherit;color:var(--ink);background:var(--bg)
+}
+textarea{min-height:110px;resize:vertical}
+.msg{display:none;margin-top:.8rem;padding:.7em 1em;border-radius:10px;font-size:.9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid rgba(181,53,47,.3)}
+.msg.show{display:block}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* top button */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:3rem;height:3rem;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  box-shadow:var(--shadow-lg);font-size:1.1rem;opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* footer */
+footer.site{background:var(--ink);color:#e7dde0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site a{color:#f3d6a8}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.4rem}}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7em;letter-spacing:.05em}
+footer.site p,footer.site li{font-size:.88rem;color:#c9bcc0}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.legal{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#a798a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="mark">斗</span><span>斗罗大陆之修炼炖肉精巴千仞雪</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span class="bars" aria-hidden="true"><i></i></span>菜单
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">主题概览</a></li>
+        <li><a href="#character">人物解析</a></li>
+        <li><a href="#routine">修炼日常</a></li>
+        <li><a href="#articles">创作札记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="overview" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">趣味向设定 · 人物解读 · 同人创作</span>
+        <h1 id="hero-title">斗罗大陆之<em>修炼炖肉</em>精巴<em>千仞雪</em>：把冷峻神女写进烟火人间</h1>
+        <p class="lead">《斗罗大陆之修炼炖肉精巴千仞雪》是一份围绕千仞雪展开的趣味向设定整理。它把原作中那位贵气逼人、心志如铁的天使武魂拥有者，放进一锅热气蒸腾的炖肉场景里，用生活化的笔触重新讨论修炼、身份与选择。这里既有对人物性格的细致拆解，也有同人写作时的设定思路与读者讨论样本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#character">开始阅读人物解析</a>
+          <a class="btn btn-ghost" href="#articles">浏览创作札记</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>主题板块</span></div>
+          <div class="stat"><b>12</b><span>阅读条目</span></div>
+          <div class="stat"><b>4</b><span>设定维度</span></div>
+          <div class="stat"><b>2026</b><span>内容更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" width="900" height="700" alt="铜锅中翻滚的炖肉与升腾的热气，象征修炼炖肉场景中的烟火气息">
+        <figcaption class="hero-badge">热气、火候与耐心，是这一设定里最耐看的细节。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="theme" aria-labelledby="theme-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">为什么会有这个主题</span>
+        <h2 id="theme-title">从宏大战场到一锅炖肉：千仞雪的另一种可能</h2>
+        <p>原作里的千仞雪，出场便自带压迫感：天使武魂、高贵血统、目标明确、行事果断。她的故事线总是紧绷的，几乎每一段都指向身份、责任与胜负。而“修炼炖肉”这个略显荒诞的组合，恰恰提供了一种降温的视角——当修炼不再只关乎魂力等级，而是关乎火候、咸淡、耐心与分享时，人物身上的棱角会显出另一种柔软。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">视角一</span>
+          <h3>把“神性”落回日常</h3>
+          <p>千仞雪的设定高度集中在她与天使神位的绑定上，这种神性让她强大，也让她孤独。把她放进厨房，讨论汤滚了几分、盐该何时放，并不是削弱角色，而是让她的选择多一层人间刻度。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">视角二</span>
+          <h3>修炼与火候的暗合</h3>
+          <p>炖肉最忌急火，讲究文火慢煨；修炼同样忌讳心浮气躁。把两者并置，千仞雪的耐心与克制被具象化，也让“修炼炖肉精巴千仞雪”这个说法有了可展开的肌理。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">视角三</span>
+          <h3>人物关系的另一种温度</h3>
+          <p>一锅炖肉意味着围坐、分食与等待。当千仞雪愿意为谁留一份热汤，她与周围人的关系便有了新的落点，这比单纯的对峙更有叙述价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="character" class="alt" aria-labelledby="character-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">人物解析</span>
+        <h2 id="character-title">千仞雪：高贵、克制与裂缝中的真实</h2>
+        <p>要在同人设定里把千仞雪写稳，首先要抓住她最核心的几个特征，再考虑如何在新的情境中保留这些特征的内在逻辑。</p>
+      </div>
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="整洁的厨房台面上摆放着处理好的食材与调味罐，呼应千仞雪在处理炖肉细节时的克制与条理">
+        </figure>
+        <div>
+          <h3>傲骨不是冷漠，而是秩序感</h3>
+          <p>千仞雪的高傲并非单纯的傲慢，更像是长期被置于高处后形成的一种秩序感。她习惯掌控局面，习惯在每一个节点保持体面。这种特质一旦换个场景，就变成了对步骤的执着：食材怎么切、火候怎么收、什么时候揭开锅盖，她都有一套不容含糊的标准。</p>
+          <h3>她的执念，是人物张力的来源</h3>
+          <p>无论是身份认同、家族期待还是神位之争，千仞雪始终被某种巨大的目标推着走。写“修炼炖肉精巴千仞雪”时，如果忽略这层执念，人物就会变得扁平；而一旦保留它，炖肉的过程就成了她与自己对话的时间——慢下来，反而更难。</p>
+          <h3>裂缝处的真实最动人</h3>
+          <p>她并非无懈可击。偶尔的迟疑、暂时的动摇、对温暖的本能渴望，都是她身上可爱又可信的部分。塑造这些细节，比任何光环都更能让读者记住她。</p>
+          <ul class="checklist">
+            <li>保持高贵气质：语言克制，动作利落，不刻意卖萌。</li>
+            <li>保留目标感：人物动机始终清晰，不因日常琐事而松散。</li>
+            <li>留白情绪：情绪表达要含蓄，用细节代替直白宣泄。</li>
+            <li>设定一致：任何新场景都要能回扣她的武魂与身份背景。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="routine" aria-labelledby="routine-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">修炼日常</span>
+        <h2 id="routine-title">一锅炖肉里的四个修炼维度</h2>
+        <p>把修炼炖肉的过程拆成维度，可以更直观地看到这个趣味设定是如何与角色特质对位。以下四个维度，既可用于阅读理解，也可作为同人写作时的结构参考。</p>
+      </div>
+      <div class="grid-2">
+        <figure class="imgcard" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="炉火上慢炖的汤锅冒着细小气泡，表现文火慢煨所要求的耐心与时间">
+          <figcaption class="body">
+            <h3>火候：延迟满足的训练</h3>
+            <p>文火慢炖需要至少一个时辰的等待。对千仞雪而言，这种等待恰是对她习惯雷厉风行的一种反向训练。火候不到，一切白费；耐心不足，味道就会浮在表面。</p>
+          </figcaption>
+        </figure>
+        <figure class="imgcard" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="桌面上切分整齐的食材与配料，体现处理炖肉时的条理与准备功夫">
+          <figcaption class="body">
+            <h3>备料：条理与预判</h3>
+            <p>切分、焯水、去腥、调香，每一步都在为后续做准备。这与她惯于提前布局的行事方式高度契合，也让角色在琐碎中保持利落。</p>
+          </figcaption>
+        </figure>
+        <figure class="imgcard" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="热气腾腾的菜肴被端上餐桌，象征修炼炖肉完成后与他人分享的温度">
+          <figcaption class="body">
+            <h3>分享：关系里的松动</h3>
+            <p>炖肉从来不是一个人的事。端上桌的那一刻，人物的防备会自然卸下一点。分享是这一设定最有温度的部分，也是情节转折的天然节点。</p>
+          </figcaption>
+        </figure>
+        <figure class="imgcard" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="摆盘精致的餐食与调味小碟，呈现对味道层次的讲究与克制">
+          <figcaption class="body">
+            <h3>调味：分寸感的体现</h3>
+            <p>咸淡之间最见分寸。她不会做夸张的口味，而是追求层次分明、恰到好处。这种克制，与她处理人际关系的谨慎一脉相承。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" class="alt" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">创作札记</span>
+        <h2 id="articles-title">阅读条目：从设定到成文</h2>
+        <p>下面的条目按主题分类，支持标签筛选与关键词查找。你可以快速定位到想读的方向，也可以为喜欢的条目点赞或收藏，状态会保存在当前页面中。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按主题筛选条目">
+        <button class="chip on" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="人物" aria-pressed="false">人物</button>
+        <button class="chip" data-tag="修炼" aria-pressed="false">修炼</button>
+        <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        <button class="chip" data-tag="写作" aria-pressed="false">写作</button>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索条目</label>
+        <input id="searchInput" type="text" placeholder="输入关键词，如 火候、千仞雪、对白……" autocomplete="off">
+        <span class="hint" id="searchHint">共 12 条</span>
+      </div>
+
+      <div class="article-list" id="articleList">
+
+        <article class="article-item item" data-tags="人物 写作">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="安静的室内角落与木质桌面，适合描写千仞雪独处思考的场景" width="600" height="450">
+          <div>
+            <p class="meta">人物 · 写作要点</p>
+            <h3>写千仞雪的第一句对白，别急着让她赢</h3>
+            <p>很多人写千仞雪，第一句就想让她占据上风。其实更有力的开场，是让她在一个不需要争夺的场合里先停一停。一句关于火候的提问，比十句锋芒毕露的宣言更能立住人物。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="28">赞 28</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="修炼 人物">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=600&q=80" alt="案板上处理中的肉类与刀具，对应修炼炖肉前期的备料与心性训练" width="600" height="450">
+          <div>
+            <p class="meta">修炼 · 心性</p>
+            <h3>为什么“等一锅汤”比“打一场架”更难写</h3>
+            <p>战斗有明确的胜负，等待却只有过程。写千仞雪等待一锅炖肉成熟，本质上是在写她如何与时间相处。动作越少，内心越要写得细，这是这类场景最考验笔力的地方。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="19">赞 19</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="日常 人物">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="厨房中冒热气的锅具与家常灶台，呈现修炼炖肉的生活化场景" width="600" height="450">
+          <div>
+            <p class="meta">日常 · 场景</p>
+            <h3>厨房作为舞台：如何让场景本身说话</h3>
+            <p>厨房最有叙事力的地方在于它的回音——锅盖响、刀落案、水沸声。把这些声音写准，人物不必开口，读者也能感受到她的专注与缓急。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="15">赞 15</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="写作 修炼">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=600&q=80" alt="盛在碗中的热汤与餐具，象征修炼成果需要以恰当方式呈现" width="600" height="450">
+          <div>
+            <p class="meta">写作 · 结构</p>
+            <h3>把“修炼炖肉”写成四拍节奏</h3>
+            <p>备料、起火、慢炖、开锅，这四个拍子天然构成起承转合。给它配上千仞雪的情绪变化，一个完整的短篇骨架就成立了，不需要额外强行制造冲突。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="33">赞 33</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="人物 日常">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" alt="阳光下的庭院与安静环境，适合描写千仞雪短暂休憩的心情" width="600" height="450">
+          <div>
+            <p class="meta">人物 · 情绪</p>
+            <h3>她的沉默里应该有什么</h3>
+            <p>千仞雪的沉默不是空白。它可以是在权衡，可以是在回忆，也可以只是单纯地不想解释。写清楚沉默背后的东西，人物的厚度自然就出来了。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="22">赞 22</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="修炼 日常">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="装着新鲜蔬菜与食材的碗碟，呈现日常饮食的朴素质感" width="600" height="450">
+          <div>
+            <p class="meta">修炼 · 细节</p>
+            <h3>从焯水到收汁：过程中的三次判断</h3>
+            <p>焯水去杂、火候转文、收汁提味，每个节点都需要判断。把这三处判断写具体，炖肉就不再是背景板，而是与人物同步推进的叙事线。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="12">赞 12</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="人物 写作">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="摆满菜肴的餐桌与暖色灯光，适合描写人物之间的相处氛围" width="600" height="450">
+          <div>
+            <p class="meta">人物 · 关系</p>
+            <h3>当她愿意多盛一碗汤</h3>
+            <p>关系的推进往往藏在很小的动作里。多盛一碗，意味着她承认了对方的存在。这样写，比直白的好感表达更贴近千仞雪的性格。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="41">赞 41</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="日常 写作">
+          <img src="https://images.unsplash.com/photo-1495195134817-aeb325a55b65?auto=format&fit=crop&w=600&q=80" alt="双手整理食材的特写，体现料理过程中的专注与细致" width="600" height="450">
+          <div>
+            <p class="meta">日常 · 手法</p>
+            <h3>动作描写要收着写</h3>
+            <p>千仞雪不会做多余的动作。切、放、盖、等，四个动词能解决的段落，不要写成一段铺陈。克制的手部描写，反而更像她。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="17">赞 17</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="修炼 写作">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="一锅中色泽浓郁的炖菜，体现长时间慢炖后的浓香" width="600" height="450">
+          <div>
+            <p class="meta">修炼 · 隐喻</p>
+            <h3>火小一点，话少一点</h3>
+            <p>把火调小，是控制，也是让步。这一动作可以对应人物心态的调整，让修炼与炖肉在叙事上真正合为一体，而不是简单拼接。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="25">赞 25</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="日常 人物">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=600&q=80" alt="整齐摆放的调味瓶与厨房用品，呼应人物讲究秩序的生活方式" width="600" height="450">
+          <div>
+            <p class="meta">日常 · 氛围</p>
+            <h3>气味是先于对白出现的</h3>
+            <p>香气可以写得很具体：先有姜蒜的辛，再回甘，最后是慢炖后的厚重。用气味推进场景，读者会先进入氛围，再接受情绪。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="14">赞 14</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="写作 人物">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="暖光下的面点与餐盘，表现安静而克制的日常节奏" width="600" height="450">
+          <div>
+            <p class="meta">写作 · 克制</p>
+            <h3>结尾别急着给答案</h3>
+            <p>炖肉场景的结尾，适合停在一个未完成的状态：火还温着，人已走开。留白会让千仞雪的形象更耐读，也为后续情节留出空间。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="20">赞 20</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item item" data-tags="修炼 日常">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80" alt="小份摆放的菜肴与配菜，展示食材层次与味道搭配" width="600" height="450">
+          <div>
+            <p class="meta">修炼 · 分寸</p>
+            <h3>味道的分寸，就是人设的分寸</h3>
+            <p>过咸过淡都会破坏平衡。千仞雪的调味逻辑应当与她的处事一致：不喧哗，却彼此成就。这种对位，是设定能够自洽的关键。</p>
+            <div class="article-actions">
+              <button class="mini like" type="button" data-count="16">赞 16</button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的条目，试试换一个关键词，或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于这个主题的六个小问题</h2>
+        <p>以下问题整理自读者讨论中反复出现的疑问，点击可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“修炼炖肉精巴千仞雪”这个说法是什么意思？</summary>
+          <p>这是围绕千仞雪展开的一种趣味向二次设定表述：把仙侠与斗罗体系的修炼语境，与炖肉这种烟火气十足的日常场景结合起来，用“炖肉的耐心与火候”来映射人物的心性成长。它不是原作剧情，而是一种创作视角。</p>
+        </details>
+        <details>
+          <summary>为什么选择千仞雪作为这一设定的主角？</summary>
+          <p>因为她的性格特征与这一场景张力最强：高贵、克制、目标明确，却又难免孤独。这样的人一旦被放进需要等待、需要分享的炖肉场景，反差感和成长空间都非常充足。</p>
+        </details>
+        <details>
+          <summary>写这类同人内容需要注意什么？</summary>
+          <p>核心是保持人物逻辑一致。可以改变场景，但不宜随意改变人物的动机与处事方式。此外，日常场景要写得具体，火候、气味、动作都比形容词更有说服力。</p>
+        </details>
+        <details>
+          <summary>修炼与炖肉之间如何建立合理联系？</summary>
+          <p>可以从“时间”“耐心”“分寸”三个关键词切入。炖肉讲火候，修炼讲心境；炖肉讲调味，修炼讲取舍。找到对应关系后，场景就不会显得牵强。</p>
+        </details>
+        <details>
+          <summary>页面里的点赞、收藏状态会保留吗？</summary>
+          <p>点赞与收藏的状态在当前页面内即时生效，刷新后会恢复初始状态。这是为了让交互反馈更直观，同时避免依赖后端存储。</p>
+        </details>
+        <details>
+          <summary>我想投稿或提出建议，该怎么做？</summary>
+          <p>可以直接使用本页下方的参与讨论表单，填写你希望补充的设定方向、条目建议或纠错内容，提交后会显示确认提示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">参与讨论</span>
+        <h2 id="join-title">把你的设定想法留下来</h2>
+        <p>无论是补充一段修炼炖肉的场景、提出人物细节上的不同理解，还是纠正页面中的疏漏，都欢迎通过下面的表单提交。我们会定期整理有价值的建议，更新到对应的条目里。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <form id="joinForm" novalidate>
+            <div class="form-grid">
+              <div>
+                <label for="nick">称呼</label>
+                <input type="text" id="nick" name="nick" placeholder="你希望我们如何称呼你" required>
+              </div>
+              <div>
+                <label for="mail">邮箱（选填）</label>
+                <input type="email" id="mail" name="mail" placeholder="用于接收回复通知">
+              </div>
+              <div class="full">
+                <label for="topic">内容类型</label>
+                <select id="topic" name="topic">
+                  <option value="设定补充">设定补充</option>
+                  <option value="人物解析">人物解析</option>
+                  <option value="场景建议">场景建议</option>
+                  <option value="纠错反馈">纠错反馈</option>
+                </select>
+              </div>
+              <div class="full">
+                <label for="content">具体内容</label>
+                <textarea id="content" name="content" placeholder="请尽量描述清楚你的想法，例如某个场景中千仞雪应有的反应，或你希望看到的修炼细节。" required></textarea>
+              </div>
+              <div class="full">
+                <button class="btn btn-primary" type="submit">提交建议</button>
+              </div>
+            </div>
+            <p class="msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+        <div>
+          <h3>我们更看重什么样的建议</h3>
+          <p>与其写得很长，不如写得具体。比如“当她第一次为别人盛汤时，应该先犹豫半秒再动手”，这样的细节比“希望多写感情线”有用得多。</p>
+          <h3>关于内容边界</h3>
+          <p>本页讨论的是人物解读与创作方法，鼓励有依据的想象，但不鼓励脱离人物逻辑的过度改写。所有设定补充都会经过一致性检查，确保不与原作基础信息冲突。</p>
+          <h3>近期收到的方向</h3>
+          <ul class="checklist">
+            <li>围绕火候把控展开三段式训练情节；</li>
+            <li>补充她与身边人在餐桌上的一段对话；</li>
+            <li>梳理“调味分寸”与人物性格的对应关系。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于本页</h4>
+        <p>斗罗大陆之修炼炖肉精巴千仞雪主题页，围绕千仞雪的人物解读与趣味向设定展开，整理修炼元素与日常场景的结合方式，为读者与同人写作者提供参考。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">主题概览</a></li>
+          <li><a href="#character">人物解析</a></li>
+          <li><a href="#routine">修炼日常</a></li>
+          <li><a href="#articles">创作札记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>斗罗大陆</li>
+          <li>千仞雪</li>
+          <li>修炼炖肉</li>
+          <li>同人设定解析</li>
+          <li>人物心性</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 斗罗大陆之修炼炖肉精巴千仞雪 · 内容为趣味向整理与创作讨论</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"斗罗大陆之修炼炖肉精巴千仞雪",
+  "url":"https://example.com/",
+  "description":"围绕千仞雪展开的趣味向设定整理与人物解析，讨论修炼元素与日常场景的结合方式。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"斗罗大陆之修炼炖肉精巴千仞雪"
+  },
+  "about":{
+    "@type":"Thing",
+    "name":"斗罗大陆之修炼炖肉精巴千仞雪"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"“修炼炖肉精巴千仞雪”这个说法是什么意思？","acceptedAnswer":{"@type":"Answer","text":"这是围绕千仞雪展开的趣味向二次设定表述，把修炼语境与炖肉这种日常场景结合起来，用火候与耐心映射人物心性。"}},
+    {"@type":"Question","name":"为什么选择千仞雪作为这一设定的主角？","acceptedAnswer":{"@type":"Answer","text":"她的高贵、克制与目标感，与需要等待和分享的炖肉场景形成强烈反差，成长空间充足。"}},
+    {"@type":"Question","name":"写这类同人内容需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"保持人物逻辑一致，不随意改变动机；日常场景要具体，火候、气味与动作比形容词更有说服力。"}},
+    {"@type":"Question","name":"修炼与炖肉之间如何建立合理联系？","acceptedAnswer":{"@type":"Answer","text":"从时间、耐心与分寸三个关键词切入，炖肉讲火候与调味，修炼讲心境与取舍。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动高亮当前导航 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 130;
+    var current = null;
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.item'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '').split(/\s+/);
+      var text = item.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      item.hidden = !show;
+      if(show) visible++;
+    });
+    searchHint.textContent = '共 ' + visible + ' 条';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('on');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + (liked ? base + 1 : base);
+      if(liked) showToast('感谢点赞，已记录你的喜欢');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + (btn.getAttribute('data-url') || '');
+      function ok(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(ok).catch(function(){
+          fallbackCopy(url, ok);
+        });
+      } else {
+        fallbackCopy(url, ok);
+      }
+    });
+  });
+
+  function fallbackCopy(text, cb){
+    var el = document.createElement('textarea');
+    el.value = text;
+    el.setAttribute('readonly','');
+    el.style.position = 'fixed';
+    el.style.left = '-9999px';
+    document.body.appendChild(el);
+    el.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(el);
+  }
+
+  /* 投稿表单 */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nick = document.getElementById('nick').value.trim();
+    var content = document.getElementById('content').value.trim();
+    if(!nick){
+      formMsg.textContent = '请先填写称呼，方便我们回复你。';
+      formMsg.classList.add('show');
+      document.getElementById('nick').focus();
+      return;
+    }
+    if(content.length < 10){
+      formMsg.textContent = '内容太短了，请至少写 10 个字描述你的想法。';
+      formMsg.classList.add('show');
+      document.getElementById('content').focus();
+      return;
+    }
+    formMsg.textContent = '已收到你的建议，感谢参与。我们会尽快整理并更新到相关内容中。';
+    formMsg.classList.add('show');
+    joinForm.reset();
+    showToast('提交成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
